@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Paxon Launcher</title>
+  <meta
+    name="description"
+    content="Privacy Policy for Paxon Launcher (com.paxon.launcher), a minimalist, distraction-free Android home screen launcher built for focus and calm."
+  />
+  <meta property="og:title" content="Privacy Policy — Paxon Launcher" />
+  <meta
+    property="og:description"
+    content="No data collected, no ads, no tracking. All focus checks, notification dots, and intentional-open logs stay strictly on your device."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <style>
+    :root {
+      --bg: #191919;
+      --surface: #222225;
+      --surface-elevated: #28282c;
+      --border: #333338;
+      --border-subtle: #2b2b30;
+      --text: #f3f1eb;
+      --text-muted: #a6a6ae;
+      --text-soft: #85858e;
+      --accent: #7dbab8;
+      --accent-soft: rgba(125, 186, 184, 0.14);
+      --accent-warm: #f0803c;
+      --accent-warm-soft: rgba(240, 128, 60, 0.12);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 420px at 15% -5%, rgba(125, 186, 184, 0.08), transparent 60%),
+        radial-gradient(700px 360px at 90% 0%, rgba(240, 128, 60, 0.06), transparent 60%),
+        var(--bg);
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+        "Liberation Mono", "Courier New", monospace;
+      font-size: 0.85em;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-subtle);
+      padding: 0.12em 0.42em;
+      border-radius: 6px;
+      color: #e4e2dc;
+      word-break: break-word;
+    }
+
+    /* Sticky top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(25, 25, 25, 0.82);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.85rem;
+    }
+
+    .topbar-links a {
+      color: var(--text-muted);
+    }
+
+    .topbar-links a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    /* Main container */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2.75rem 1.25rem 4rem;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 0.5rem 0 2.25rem;
+    }
+
+    .hero-logo {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+      margin-bottom: 1.15rem;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.95rem, 4vw, 2.55rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.18;
+    }
+
+    .hero-subtitle {
+      margin: 0.75rem auto 1.25rem;
+      max-width: 580px;
+      color: var(--text-muted);
+      font-size: 1.03rem;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.34rem 0.78rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .pill strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Summary grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: 1.5rem 0 2.25rem;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1rem;
+    }
+
+    .summary-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 0.7rem;
+    }
+
+    .summary-icon.warm {
+      background: var(--accent-warm-soft);
+      color: var(--accent-warm);
+    }
+
+    .summary-card h2 {
+      margin: 0 0 0.32rem;
+      font-size: 0.94rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .summary-card p {
+      margin: 0;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    /* TOC */
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 2rem;
+    }
+
+    .toc-title {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-soft);
+      margin: 0 0 0.8rem;
+      font-weight: 600;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.55rem;
+    }
+
+    .toc-links a {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 0.28rem 0.75rem;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toc-links a:hover {
+      background: var(--accent-soft);
+      border-color: rgba(125, 186, 184, 0.35);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    /* Policy sections */
+    .policy-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem 1.7rem;
+      margin-bottom: 1.15rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .policy-section h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.25rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .policy-section h3 {
+      margin: 1.25rem 0 0.45rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .policy-section p {
+      margin: 0 0 0.85rem;
+      color: #dedcd5;
+      font-size: 0.96rem;
+    }
+
+    .policy-section p:last-child,
+    .policy-section ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 0.3rem 0 0.95rem;
+      padding-left: 1.25rem;
+      color: #dedcd5;
+      font-size: 0.95rem;
+    }
+
+    .policy-section li {
+      margin-bottom: 0.45rem;
+    }
+
+    .callout {
+      margin: 1rem 0 0;
+      padding: 0.95rem 1.1rem;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid rgba(125, 186, 184, 0.28);
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .callout strong {
+      color: #a9dad8;
+    }
+
+    .callout.warm {
+      background: var(--accent-warm-soft);
+      border-color: rgba(240, 128, 60, 0.28);
+    }
+
+    .callout.warm strong {
+      color: #f6b084;
+    }
+
+    /* Permissions table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1rem 0 1rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+      font-size: 0.88rem;
+      background: rgba(25, 25, 25, 0.45);
+    }
+
+    thead th {
+      text-align: left;
+      padding: 0.78rem 0.9rem;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-soft);
+      background: var(--surface-elevated);
+      border-bottom: 1px solid var(--border);
+      font-weight: 600;
+    }
+
+    tbody td {
+      padding: 0.82rem 0.9rem;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+      color: #dedcd5;
+      line-height: 1.5;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 0.3rem;
+      padding: 0.12rem 0.48rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .badge.optional {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .badge.core {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-muted);
+    }
+
+    .not-used {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.55rem;
+    }
+
+    .not-used span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 0.24rem 0.68rem;
+    }
+
+    /* Contact card */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 0.85rem;
+    }
+
+    .contact-item {
+      background: rgba(25, 25, 25, 0.5);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 0.9rem 1rem;
+    }
+
+    .contact-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-soft);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-value {
+      font-size: 0.95rem;
+      color: var(--text);
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    footer {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+      text-align: center;
+      color: var(--text-soft);
+      font-size: 0.84rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    footer p {
+      margin: 0.3rem 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 760px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .policy-section {
+        padding: 1.35rem 1.2rem;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar-links {
+        gap: 0.75rem;
+        font-size: 0.8rem;
+      }
+    }
+
+    @media (max-width: 460px) {
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+
+      main {
+        padding-top: 2rem;
+      }
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+
+      .topbar,
+      .toc {
+        display: none;
+      }
+
+      .policy-section,
+      .summary-card,
+      .contact-item,
+      .pill {
+        background: #ffffff;
+        border-color: #d4d4d8;
+        color: #111111;
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      .policy-section p,
+      .policy-section li,
+      tbody td,
+      .summary-card p {
+        color: #27272a;
+      }
+
+      code {
+        background: #f4f4f5;
+        border-color: #d4d4d8;
+        color: #18181b;
+      }
+
+      a {
+        color: #0f766e;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <img src="assets/logo.png" alt="Paxon Launcher logo" />
+        <span>Paxon Launcher</span>
+      </a>
+      <nav class="topbar-links" aria-label="Page navigation">
+        <a href="#permissions">Permissions</a>
+        <a href="#third-party">Weather API</a>
+        <a href="#deletion">Your Data</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-logo" src="assets/logo.png" alt="Paxon Launcher Logo" />
+      <h1>Privacy Policy</h1>
+      <p class="hero-subtitle">
+        Paxon Launcher is a minimalist, distraction-free Android home screen
+        launcher built for focus and calm. Your phone's activity stays on your
+        device.
+      </p>
+      <div class="meta-pills">
+        <span class="pill"><strong>App:</strong> Paxon Launcher</span>
+        <span class="pill"><strong>Package:</strong> <code>com.paxon.launcher</code></span>
+        <span class="pill"><strong>Effective:</strong> December 29, 2026</span>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="Privacy highlights">
+      <div class="summary-card">
+        <div class="summary-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <h2>No Data Collected</h2>
+        <p>We do not collect, upload, sell, or share personal user data or app usage logs.</p>
+      </div>
+
+      <div class="summary-card">
+        <div class="summary-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="m4.9 4.9 14.2 14.2"/>
+          </svg>
+        </div>
+        <h2>No Ads or Tracking</h2>
+        <p>Zero user accounts, zero ad SDKs, zero analytics trackers, and no crash-reporting SDKs.</p>
+      </div>
+
+      <div class="summary-card">
+        <div class="summary-icon warm" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="14" height="20" x="5" y="2" rx="2" ry="2"/>
+            <path d="M12 18h.01"/>
+          </svg>
+        </div>
+        <h2>On-Device Only</h2>
+        <p>Focus checks, notification dots, and intentional-open logs never leave your phone.</p>
+      </div>
+
+      <div class="summary-card">
+        <div class="summary-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <h2>No Location Access</h2>
+        <p>Weather uses manual city search via Open-Meteo — GPS permissions are never requested.</p>
+      </div>
+    </section>
+
+    <nav class="toc" aria-label="Contents">
+      <p class="toc-title">On this page</p>
+      <div class="toc-links">
+        <a href="#overview">1. Overview</a>
+        <a href="#local-data">2. Local On-Device Storage</a>
+        <a href="#permissions">3. Permissions &amp; Processing</a>
+        <a href="#third-party">4. Third-Party Services</a>
+        <a href="#sharing">5. Sharing &amp; Advertising</a>
+        <a href="#deletion">6. Control &amp; Data Deletion</a>
+        <a href="#children">7. Children's Privacy</a>
+        <a href="#security">8. Security</a>
+        <a href="#changes">9. Policy Changes</a>
+        <a href="#contact">10. Contact</a>
+      </div>
+    </nav>
+
+    <section class="policy-section" id="overview">
+      <h2><span class="section-num">1</span> Overview</h2>
+      <p>
+        This Privacy Policy explains how <strong>Paxon Launcher</strong>
+        (package name <code>com.paxon.launcher</code>), developed by
+        <strong>Akshay</strong> ("we", "our", "us"), handles information
+        when you use our Android home screen launcher application.
+      </p>
+      <p>
+        Paxon Launcher is designed to work offline-first and strictly on your
+        device. We do not operate user accounts, cloud sync servers, or remote
+        databases for launcher data, and we do not collect or share personal
+        information with us or any third party.
+      </p>
+      <div class="callout">
+        <strong>Google Play Data Safety summary:</strong> Paxon Launcher does
+        <strong>not</strong> collect or share any user data. All sensitive
+        features run locally in real time on your device.
+      </div>
+    </section>
+
+    <section class="policy-section" id="local-data">
+      <h2><span class="section-num">2</span> Information Stored Locally on Your Device</h2>
+      <p>
+        To provide launcher customization and focus features, Paxon Launcher
+        stores the following data <strong>exclusively inside your device's
+        private app storage</strong>. Android Auto Backup is disabled
+        (<code>android:allowBackup="false"</code>), so this data is not
+        automatically backed up to Google Drive or other cloud storage by the
+        app.
+      </p>
+      <ul>
+        <li>
+          <strong>Layout, Widgets &amp; Settings</strong>
+          (<code>AsyncStorage</code> / <code>SharedPreferences</code>): Your
+          home screen icon positions, folders, widget placements and
+          configurations, font selection, wallpaper and dimness settings,
+          Year Dots customization, priority apps list, and any apps paused for
+          the rest of the day (which automatically expire at 12:00 AM local
+          time).
+        </li>
+        <li>
+          <strong>Intentional App Opening Log</strong> (local SQLite database
+          <code>paxon_intentional_opens.db</code>): When Focus mode or the
+          Pomodoro Focus timer is active and you tap a distracting app, Paxon
+          Launcher records the prompt locally — including the app name and
+          package name, chosen reason (<em>Specific task</em>,
+          <em>Taking a break</em>, <em>Boredom</em>, or <em>Habit</em>),
+          outcome, countdown wait duration, trigger source, launch origin, and
+          local date/hour. This database stays strictly on your device and is
+          never uploaded or transmitted.
+        </li>
+        <li>
+          <strong>Weather Cache:</strong> The latest temperature, condition,
+          and daily high/low for the city you manually choose in the Weather
+          widget, cached locally for approximately 30 minutes to minimize
+          network requests.
+        </li>
+        <li>
+          <strong>Custom Wallpaper URI:</strong> If you select a personal photo
+          for your wallpaper or Year Dots background, Android's system document
+          picker grants read access only to that single selected image so it can
+          be rendered locally on your device.
+        </li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="permissions">
+      <h2><span class="section-num">3</span> Android Permissions &amp; On-Device Processing</h2>
+      <p>
+        Special permissions in Paxon Launcher are <strong>optional</strong> and
+        requested only when you enable the corresponding feature. Before
+        directing you to Android's system settings for Usage Access or Display
+        Over Other Apps, the app presents a clear in-app disclosure explaining
+        why the permission is needed.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission / Capability</th>
+              <th>Purpose &amp; Data Handling</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <code>PACKAGE_USAGE_STATS</code><br />
+                <span>Usage Access</span><br />
+                <span class="badge optional">Optional</span>
+              </td>
+              <td>
+                Used strictly while Focus mode, the Pomodoro Focus timer, or a
+                daily app pause is active to detect if a paused app is opened
+                from Recents or a notification so Paxon Launcher can redirect
+                you back to Home. Checked strictly on-device in real time; usage
+                stats are never stored, logged, or transmitted.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>SYSTEM_ALERT_WINDOW</code><br />
+                <span>Display Over Other Apps</span><br />
+                <span class="badge optional">Optional</span>
+              </td>
+              <td>
+                Used solely during active Focus sessions or daily app pauses to
+                bring Paxon Launcher back to the foreground when a paused app is
+                opened from Recents or notifications.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>FOREGROUND_SERVICE</code> &amp;<br />
+                <code>FOREGROUND_SERVICE_SPECIAL_USE</code><br />
+                <span class="badge core">Focus Guard</span>
+              </td>
+              <td>
+                Runs the lightweight <code>FocusGuardService</code> only while a
+                Focus session is actively running (<code>specialUse</code>
+                subtype: <em>"Focus timer app-blocking guard active only while
+                user runs a focus session"</em>) with a quiet ongoing
+                notification. The service stops automatically when the session
+                ends, pauses, resets, or switches to a break.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>ACCESS_NOTIFICATION_POLICY</code><br />
+                <span>Do Not Disturb Access</span><br />
+                <span class="badge optional">Optional</span>
+              </td>
+              <td>
+                Used only during active Focus mode / Pomodoro focus sessions to
+                silence notifications (<code>INTERRUPTION_FILTER_NONE</code>)
+                and automatically restore your previous Do Not Disturb setting
+                when Focus stops.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>POST_NOTIFICATIONS</code><br />
+                <span>Notifications (Android 13+)</span><br />
+                <span class="badge optional">Optional</span>
+              </td>
+              <td>
+                Displays the quiet ongoing status notification while Focus is
+                active (e.g., <em>"Focus is on · Distracting apps paused"</em>).
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>BIND_NOTIFICATION_LISTENER_SERVICE</code><br />
+                <span>Notification Access</span><br />
+                <span class="badge optional">Optional</span>
+              </td>
+              <td>
+                Checks <strong>presence-only</strong> pending notification counts
+                per app on-device to show minimal notification dots (hidden
+                during Focus mode), and snoozes active and incoming
+                notifications until midnight for apps you pause for the rest of
+                the day. <strong>Never reads message text, titles, or
+                notification content</strong>, and never stores or transmits
+                notification data.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>SET_WALLPAPER</code><br />
+                <span>Wallpaper</span><br />
+                <span class="badge core">Core Feature</span>
+              </td>
+              <td>
+                Applies built-in wallpapers, your chosen photo, or the dynamic
+                Year Dots wallpaper to your Home screen, Lock screen, or both.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>RECEIVE_BOOT_COMPLETED</code><br />
+                <span>Run at Startup</span><br />
+                <span class="badge core">Year Dots</span>
+              </td>
+              <td>
+                Used solely by <code>YearDotsReceiver</code> to reschedule the
+                midnight <strong>Year Dots</strong> dynamic wallpaper update
+                after a device restart (and handles app update, date, time, and
+                timezone changes).
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>REQUEST_DELETE_PACKAGES</code><br />
+                <span>Uninstall Apps</span><br />
+                <span class="badge core">Launcher Action</span>
+              </td>
+              <td>
+                Allows you to uninstall non-system apps directly from the
+                launcher's long-press context menu. Android always asks for your
+                confirmation before uninstalling.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>INTERNET</code><br />
+                <span>Network Access</span><br />
+                <span class="badge core">Weather Widget</span>
+              </td>
+              <td>
+                Used solely to search for a city and fetch weather data from
+                Open-Meteo when you configure or refresh the optional Weather
+                widget. Not used for analytics, advertising, or uploading user
+                data.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                Installed App Queries<br />
+                <span>(<code>&lt;queries&gt;</code> intents)</span><br />
+                <span class="badge core">Core Feature</span>
+              </td>
+              <td>
+                Queries launchable apps (<code>MAIN</code> /
+                <code>LAUNCHER</code>), home apps (<code>HOME</code>), and
+                <code>https</code> <code>BROWSABLE</code> intents on-device to
+                display your app drawer, launch apps, and identify games, video
+                apps, social apps, and browsers for Focus guarding. Your
+                installed app list never leaves your device.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Custom Photo Selection (No Storage Permission)</h3>
+      <p>
+        When you choose a custom photo for your wallpaper or Year Dots
+        background, Paxon Launcher opens Android's built-in system document
+        picker (<code>ACTION_OPEN_DOCUMENT</code>). The app receives access only
+        to the single image you select and never scans your gallery or requests
+        broad media/storage permissions.
+      </p>
+
+      <h3>Permissions We Do Not Request</h3>
+      <p>Paxon Launcher does <strong>not</strong> request access to:</p>
+      <div class="not-used">
+        <span>Location (GPS / Network)</span>
+        <span>Camera</span>
+        <span>Microphone</span>
+        <span>Contacts</span>
+        <span>Phone / Call Logs</span>
+        <span>SMS / Messages</span>
+        <span>Calendar</span>
+        <span>Broad Photos / Media Library</span>
+      </div>
+    </section>
+
+    <section class="policy-section" id="third-party">
+      <h2><span class="section-num">4</span> Third-Party Services</h2>
+      <p>
+        The <strong>only</strong> external network service contacted by Paxon
+        Launcher is <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>,
+        used strictly when you set up and use the optional
+        <strong>Weather widget</strong>:
+      </p>
+      <ul>
+        <li>
+          <strong>City search:</strong> Sends the city name you type to
+          <code>geocoding-api.open-meteo.com</code> to return matching city
+          names and coordinates.
+        </li>
+        <li>
+          <strong>Weather forecasts:</strong> Sends the latitude and longitude
+          of your <em>manually selected</em> city (never your device's GPS
+          location) and your preferred temperature unit (<code>°C</code> or
+          <code>°F</code>) to <code>api.open-meteo.com</code>.
+        </li>
+      </ul>
+      <p>
+        Paxon Launcher does not attach any account ID, advertising ID, device
+        fingerprint, or personal identifier to these requests. As with any
+        standard HTTPS connection, the receiving server temporarily sees the
+        requesting IP address to send back the weather response. Please review
+        <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener noreferrer">Open-Meteo's terms and privacy information</a>
+        for details on how they handle API traffic.
+      </p>
+      <p>
+        If you do not add or configure the Weather widget, Paxon Launcher makes
+        no outbound network requests at all. Fonts (Open Sans), built-in
+        wallpapers, and Pomodoro start chimes are bundled directly inside the
+        app.
+      </p>
+    </section>
+
+    <section class="policy-section" id="sharing">
+      <h2><span class="section-num">5</span> Data Sharing, Sales &amp; Advertising</h2>
+      <p>
+        We do <strong>not</strong> sell, trade, rent, or otherwise share your
+        personal information or device activity with third parties, marketers,
+        data brokers, or advertising networks.
+      </p>
+      <p>
+        Paxon Launcher contains <strong>no advertising SDKs</strong>,
+        <strong>no third-party analytics SDKs</strong>, and
+        <strong>no crash-reporting or telemetry SDKs</strong>.
+      </p>
+    </section>
+
+    <section class="policy-section" id="deletion">
+      <h2><span class="section-num">6</span> Retention, Control &amp; Data Deletion</h2>
+      <p>
+        Because we do not store any data on external servers, all data generated
+        by Paxon Launcher remains under your direct control on your device:
+      </p>
+      <ul>
+        <li>
+          <strong>Revoke permissions anytime:</strong> Open Android
+          <em>Settings → Apps → Paxon Launcher</em> to disable Notifications or
+          manage special app access (<em>Usage access</em>, <em>Display over
+          other apps</em>, <em>Do Not Disturb access</em>, and
+          <em>Notification access</em>). The launcher continues to work even if
+          you skip or revoke optional Focus permissions.
+        </li>
+        <li>
+          <strong>Clear all local data:</strong> Open Android
+          <em>Settings → Apps → Paxon Launcher → Storage &amp; cache → Clear
+          storage</em> to permanently erase your layout, settings, weather
+          cache, paused apps list, and the local intentional-open SQLite
+          database.
+        </li>
+        <li>
+          <strong>Uninstall the app:</strong> Uninstalling Paxon Launcher
+          permanently removes all locally stored app data from your device.
+        </li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="children">
+      <h2><span class="section-num">7</span> Children's Privacy</h2>
+      <p>
+        Paxon Launcher is a general-audience Android home screen launcher and is
+        not directed to children under 13 years of age. Because the app does not
+        collect personal information from any user, we do not knowingly collect
+        personal information from children.
+      </p>
+    </section>
+
+    <section class="policy-section" id="security">
+      <h2><span class="section-num">8</span> Security</h2>
+      <p>
+        All launcher settings, notification checks, Focus session guarding, and
+        intentional-open logs are processed inside Android's standard app
+        sandbox on your device. Cloud Auto Backup is explicitly disabled
+        (<code>android:allowBackup="false"</code>) to keep local data on your
+        phone, and optional weather requests to Open-Meteo are encrypted in
+        transit over HTTPS.
+      </p>
+    </section>
+
+    <section class="policy-section" id="changes">
+      <h2><span class="section-num">9</span> Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time — for example, if
+        future versions of Paxon Launcher introduce optional new features, add
+        Pro options, or change the weather data provider. Any updates will be
+        published on this page with an updated <strong>Effective date</strong>
+        at the top. We encourage you to check this page periodically.
+      </p>
+    </section>
+
+    <section class="policy-section" id="contact">
+      <h2><span class="section-num">10</span> Contact Us</h2>
+      <p>
+        If you have any questions, feedback, or concerns about this Privacy
+        Policy or how Paxon Launcher handles device permissions, please reach
+        out directly:
+      </p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Developer</div>
+          <div class="contact-value">Akshay</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Email</div>
+          <div class="contact-value">
+            <a href="mailto:akshay.paxon@gmail.com">akshay.paxon@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">App Package</div>
+          <div class="contact-value"><code>com.paxon.launcher</code></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Platform</div>
+          <div class="contact-value">Android (Google Play)</div>
+        </div>
+      </div>
+      <div class="callout">
+        <strong>Tip:</strong> When emailing about a privacy request or
+        question, please include <em>"Paxon Launcher Privacy"</em> in the
+        subject line so we can respond faster.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Akshay · Paxon Launcher (<code>com.paxon.launcher</code>)</p>
+    <p>Effective date: December 29, 2026 · Built with privacy and calm in mind.</p>
+  </footer>
+</body>
+</html>

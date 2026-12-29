@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — Paxon Launcher</title>
+  <meta
+    name="description"
+    content="Terms of Service for Paxon Launcher (com.paxon.launcher), a minimalist, distraction-free Android home screen launcher built for focus and calm."
+  />
+  <meta property="og:title" content="Terms of Service — Paxon Launcher" />
+  <meta
+    property="og:description"
+    content="Clear, plain-language Terms of Service for Paxon Launcher on Android."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="../assets/logo.png" />
+  <style>
+    :root {
+      --bg: #191919;
+      --surface: #222225;
+      --surface-elevated: #28282c;
+      --border: #333338;
+      --border-subtle: #2b2b30;
+      --text: #f3f1eb;
+      --text-muted: #a6a6ae;
+      --text-soft: #85858e;
+      --accent: #7dbab8;
+      --accent-soft: rgba(125, 186, 184, 0.14);
+      --accent-warm: #f0803c;
+      --accent-warm-soft: rgba(240, 128, 60, 0.12);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 420px at 15% -5%, rgba(125, 186, 184, 0.08), transparent 60%),
+        radial-gradient(700px 360px at 90% 0%, rgba(240, 128, 60, 0.06), transparent 60%),
+        var(--bg);
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+        "Liberation Mono", "Courier New", monospace;
+      font-size: 0.85em;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-subtle);
+      padding: 0.12em 0.42em;
+      border-radius: 6px;
+      color: #e4e2dc;
+      word-break: break-word;
+    }
+
+    /* Sticky top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(25, 25, 25, 0.82);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.85rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .topbar-links a {
+      color: var(--text-muted);
+    }
+
+    .topbar-links a:hover,
+    .topbar-links a.active {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .topbar-links a.active {
+      font-weight: 600;
+    }
+
+    /* Main container */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2.75rem 1.25rem 4rem;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 0.5rem 0 2.25rem;
+    }
+
+    .hero-logo {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+      margin-bottom: 1.15rem;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.95rem, 4vw, 2.55rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.18;
+    }
+
+    .hero-subtitle {
+      margin: 0.75rem auto 1.25rem;
+      max-width: 580px;
+      color: var(--text-muted);
+      font-size: 1.03rem;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.34rem 0.78rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .pill strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Summary grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: 1.5rem 0 2.25rem;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1rem;
+    }
+
+    .summary-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 0.7rem;
+    }
+
+    .summary-icon.warm {
+      background: var(--accent-warm-soft);
+      color: var(--accent-warm);
+    }
+
+    .summary-card h2 {
+      margin: 0 0 0.32rem;
+      font-size: 0.94rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .summary-card p {
+      margin: 0;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    /* TOC */
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 2rem;
+    }
+
+    .toc-title {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-soft);
+      margin: 0 0 0.8rem;
+      font-weight: 600;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.55rem;
+    }
+
+    .toc-links a {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 0.28rem 0.75rem;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toc-links a:hover {
+      background: var(--accent-soft);
+      border-color: rgba(125, 186, 184, 0.35);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    /* Sections */
+    .policy-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem 1.7rem;
+      margin-bottom: 1.15rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .policy-section h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.25rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .policy-section h3 {
+      margin: 1.25rem 0 0.45rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .policy-section p {
+      margin: 0 0 0.85rem;
+      color: #dedcd5;
+      font-size: 0.96rem;
+    }
+
+    .policy-section p:last-child,
+    .policy-section ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 0.3rem 0 0.95rem;
+      padding-left: 1.25rem;
+      color: #dedcd5;
+      font-size: 0.95rem;
+    }
+
+    .policy-section li {
+      margin-bottom: 0.45rem;
+    }
+
+    .callout {
+      margin: 1rem 0 0;
+      padding: 0.95rem 1.1rem;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid rgba(125, 186, 184, 0.28);
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .callout strong {
+      color: #a9dad8;
+    }
+
+    .callout.warm {
+      background: var(--accent-warm-soft);
+      border-color: rgba(240, 128, 60, 0.28);
+    }
+
+    .callout.warm strong {
+      color: #f6b084;
+    }
+
+    /* Contact card */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 0.85rem;
+    }
+
+    .contact-item {
+      background: rgba(25, 25, 25, 0.5);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 0.9rem 1rem;
+    }
+
+    .contact-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-soft);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-value {
+      font-size: 0.95rem;
+      color: var(--text);
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    footer {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+      text-align: center;
+      color: var(--text-soft);
+      font-size: 0.84rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    footer p {
+      margin: 0.3rem 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 760px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .policy-section {
+        padding: 1.35rem 1.2rem;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar-links {
+        gap: 0.75rem;
+        font-size: 0.8rem;
+      }
+    }
+
+    @media (max-width: 460px) {
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+
+      main {
+        padding-top: 2rem;
+      }
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+
+      .topbar,
+      .toc {
+        display: none;
+      }
+
+      .policy-section,
+      .summary-card,
+      .contact-item,
+      .pill {
+        background: #ffffff;
+        border-color: #d4d4d8;
+        color: #111111;
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      .policy-section p,
+      .policy-section li,
+      .summary-card p {
+        color: #27272a;
+      }
+
+      code {
+        background: #f4f4f5;
+        border-color: #d4d4d8;
+        color: #18181b;
+      }
+
+      a {
+        color: #0f766e;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">
+        <img src="../assets/logo.png" alt="Paxon Launcher logo" />
+        <span>Paxon Launcher</span>
+      </a>
+      <nav class="topbar-links" aria-label="Page navigation">
+        <a href="../privacy-policy/">Privacy Policy</a>
+        <a class="active" href="#top">Terms of Service</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-logo" src="../assets/logo.png" alt="Paxon Launcher Logo" />
+      <h1>Terms of Service</h1>
+      <p class="hero-subtitle">
+        Straightforward terms for using Paxon Launcher, a minimalist Android
+        home screen launcher designed for focus and calm.
+      </p>
+      <div class="meta-pills">
+        <span class="pill"><strong>App:</strong> Paxon Launcher</span>
+        <span class="pill"><strong>Package:</strong> <code>com.paxon.launcher</code></span>
+        <span class="pill"><strong>Effective:</strong> December 29, 2026</span>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="Terms highlights">
+      <div class="summary-card">
+        <div class="summary-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <h2>Personal Use</h2>
+        <p>Licensed for your personal, lawful use on Android devices you own or control.</p>
+      </div>
+
+      <div class="summary-card">
+        <div class="summary-icon warm" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <h2>Productivity Tool</h2>
+        <p>Focus mode and app pausing are optional aids — not parental or security locks.</p>
+      </div>
+
+      <div class="summary-card">
+        <div class="summary-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="14" height="20" x="5" y="2" rx="2" ry="2"/>
+            <path d="M12 18h.01"/>
+          </svg>
+        </div>
+        <h2>You Stay in Control</h2>
+        <p>Revoke permissions, pause/unpause apps, or switch default launchers anytime.</p>
+      </div>
+
+      <div class="summary-card">
+        <div class="summary-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="8" y1="13" x2="16" y2="13"/>
+            <line x1="8" y1="17" x2="13" y2="17"/>
+          </svg>
+        </div>
+        <h2>Provided "As Is"</h2>
+        <p>Weather relies on Open-Meteo, and Android system behavior can vary by device.</p>
+      </div>
+    </section>
+
+    <nav class="toc" aria-label="Contents">
+      <p class="toc-title">On this page</p>
+      <div class="toc-links">
+        <a href="#acceptance">1. Acceptance</a>
+        <a href="#about">2. About the App</a>
+        <a href="#license">3. License &amp; Acceptable Use</a>
+        <a href="#focus">4. Focus &amp; Permissions</a>
+        <a href="#device-features">5. Wallpapers, Audio &amp; Uninstall</a>
+        <a href="#third-party">6. Third-Party Services</a>
+        <a href="#local-data">7. On-Device Data</a>
+        <a href="#ip">8. Intellectual Property</a>
+        <a href="#updates">9. Updates &amp; Future Features</a>
+        <a href="#disclaimers">10. Warranties &amp; Liability</a>
+        <a href="#termination">11. Termination</a>
+        <a href="#changes">12. Changes &amp; Governing Law</a>
+        <a href="#contact">13. Contact</a>
+      </div>
+    </nav>
+
+    <section class="policy-section" id="acceptance">
+      <h2><span class="section-num">1</span> Acceptance of Terms</h2>
+      <p>
+        These Terms of Service ("Terms") govern your use of
+        <strong>Paxon Launcher</strong> (package name
+        <code>com.paxon.launcher</code>, the "App"), developed and provided by
+        <strong>Akshay</strong> ("we", "our", "us").
+      </p>
+      <p>
+        By downloading, installing, or using the App, you agree to these Terms
+        and acknowledge our
+        <a href="../privacy-policy/">Privacy Policy</a>. If you do not agree to
+        these Terms, please do not install or use Paxon Launcher.
+      </p>
+    </section>
+
+    <section class="policy-section" id="about">
+      <h2><span class="section-num">2</span> About the App</h2>
+      <p>
+        Paxon Launcher is a minimalist Android home screen launcher built to
+        reduce distractions. Features include a customizable home screen grid,
+        folders, a text-only app drawer, built-in widgets (Pomodoro, Clock, and
+        Weather), Focus mode with an Intentional App Opening prompt, daily app
+        pausing, notification dots, built-in wallpapers, and the dynamic
+        <strong>Year Dots</strong> daily progress wallpaper.
+      </p>
+    </section>
+
+    <section class="policy-section" id="license">
+      <h2><span class="section-num">3</span> License &amp; Acceptable Use</h2>
+      <p>
+        Subject to your compliance with these Terms, we grant you a limited,
+        non-exclusive, non-transferable, revocable license to download,
+        install, and use Paxon Launcher for your personal, non-commercial
+        purposes on Android devices you own or control.
+      </p>
+      <p>You agree not to:</p>
+      <ul>
+        <li>
+          Copy, redistribute, sell, sublicense, or republish the App or its
+          bundled assets (including wallpapers, logo, or audio chimes) as your
+          own product.
+        </li>
+        <li>
+          Modify, decompile, disassemble, or attempt to reverse engineer the App,
+          except where expressly permitted by applicable law.
+        </li>
+        <li>
+          Use the App for any unlawful purpose or in a way that interferes with
+          the normal security or operation of Android devices or third-party
+          services.
+        </li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="focus">
+      <h2><span class="section-num">4</span> Optional Permissions &amp; Focus Tools</h2>
+      <p>
+        Special Android permissions requested by Paxon Launcher — including
+        <strong>Do Not Disturb Access</strong>, <strong>Usage Access</strong>,
+        <strong>Display Over Other Apps</strong>, and
+        <strong>Notification Access</strong> — are optional. You choose whether
+        to enable them and can revoke them at any time in Android Settings.
+      </p>
+      <ul>
+        <li>
+          <strong>Self-managed productivity aid:</strong> Focus mode, the
+          Pomodoro timer, the Intentional App Opening countdown, and daily app
+          pausing are designed to support mindful phone habits. They are
+          <strong>not</strong> parental controls, enterprise security locks,
+          emergency blockers, or medical/mental-health advice.
+        </li>
+        <li>
+          <strong>No guarantee of uninterrupted blocking:</strong> Android
+          battery optimizations, device manufacturers' background limits, OS
+          updates, or revoked permissions may interrupt Focus guarding,
+          notification snoozing, or scheduled midnight resets.
+        </li>
+        <li>
+          <strong>Missed notifications:</strong> When Do Not Disturb or daily
+          app pausing is active, notifications from silenced or paused apps may
+          be delayed or muted. You are responsible for keeping essential apps
+          accessible (for example, by marking them as priority apps or avoiding
+          pausing critical communication or emergency apps).
+        </li>
+      </ul>
+      <div class="callout warm">
+        <strong>Always accessible:</strong> You can pause or stop Focus mode,
+        unpause any app, revoke permissions, or switch back to another home
+        screen launcher at any time through Android Settings.
+      </div>
+    </section>
+
+    <section class="policy-section" id="device-features">
+      <h2><span class="section-num">5</span> Wallpapers, Audio &amp; App Management</h2>
+      <ul>
+        <li>
+          <strong>Wallpapers &amp; Year Dots:</strong> Applying a built-in
+          wallpaper, custom photo, or the dynamic <strong>Year Dots</strong>
+          wallpaper updates your Home screen, Lock screen, or both according to
+          your selection. Year Dots automatically refreshes daily at local
+          midnight using Android alarms.
+        </li>
+        <li>
+          <strong>Pomodoro sound chimes:</strong> When Pomodoro sound is enabled
+          (on by default), start chimes play using Android's alarm audio stream
+          (<code>USAGE_ALARM</code>) so they can be heard during Do Not Disturb.
+          You can turn sound off anytime in the Pomodoro widget's inline
+          settings.
+        </li>
+        <li>
+          <strong>Uninstalling apps:</strong> Selecting Uninstall from the
+          launcher's context menu opens Android's standard system confirmation
+          dialog for non-system apps. Uninstalling another app and any data loss
+          within that app are handled solely by Android and the respective app.
+        </li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="third-party">
+      <h2><span class="section-num">6</span> Third-Party Services &amp; Links</h2>
+      <p>
+        The optional <strong>Weather widget</strong> retrieves forecasts and
+        city search results from
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>
+        based on a city you manually select. We do not control Open-Meteo's
+        availability, rate limits, or accuracy, and weather data should not be
+        relied upon for safety-critical or emergency decisions.
+      </p>
+      <p>
+        Paxon Launcher launches other apps installed on your device. Those
+        third-party apps, as well as the Google Play Store used to distribute
+        Paxon Launcher, are governed by their own terms of service and privacy
+        policies.
+      </p>
+    </section>
+
+    <section class="policy-section" id="local-data">
+      <h2><span class="section-num">7</span> On-Device Data &amp; Backups</h2>
+      <p>
+        Paxon Launcher stores your layout, preferences, paused apps, and local
+        Intentional App Opening log (<code>paxon_intentional_opens.db</code>)
+        strictly on your device. Android Auto Backup is disabled
+        (<code>android:allowBackup="false"</code>), so we do not hold a remote
+        copy of your data.
+      </p>
+      <p>
+        Clearing the App's storage or uninstalling Paxon Launcher permanently
+        deletes all local settings and logs. We cannot recover data removed from
+        your device.
+      </p>
+    </section>
+
+    <section class="policy-section" id="ip">
+      <h2><span class="section-num">8</span> Intellectual Property</h2>
+      <p>
+        Paxon Launcher, including its name, logo, visual design, layout logic,
+        bundled STILLNESS wallpapers, and custom Pomodoro audio chimes, is owned
+        by Akshay or licensed for use in the App and protected by applicable
+        intellectual property laws.
+      </p>
+      <p>
+        Bundled third-party assets (such as the Open Sans font) remain subject
+        to their respective open-source licenses. Third-party app names,
+        packages, and icons displayed in your launcher remain the property of
+        their respective owners.
+      </p>
+    </section>
+
+    <section class="policy-section" id="updates">
+      <h2><span class="section-num">9</span> Updates, Changes &amp; Future Features</h2>
+      <p>
+        We may release updates to fix bugs, improve performance, adapt to new
+        Android versions, or add, modify, or remove features over time. If
+        optional paid or Pro features are introduced in the future, any pricing
+        or purchase terms will be clearly presented through the Google Play
+        Store before you decide to purchase.
+      </p>
+      <p>
+        We are not obligated to provide ongoing maintenance, technical support,
+        or compatibility with every Android device or OS version.
+      </p>
+    </section>
+
+    <section class="policy-section" id="disclaimers">
+      <h2><span class="section-num">10</span> Disclaimer of Warranties &amp; Limitation of Liability</h2>
+      <p>
+        Paxon Launcher is provided <strong>"AS IS"</strong> and
+        <strong>"AS AVAILABLE"</strong> without warranties of any kind, whether
+        express, implied, or statutory — including implied warranties of
+        merchantability, fitness for a particular purpose, non-infringement,
+        uninterrupted operation, or error-free performance.
+      </p>
+      <p>
+        To the maximum extent permitted by applicable law, Akshay shall not be
+        liable for any indirect, incidental, special, consequential, or punitive
+        damages, or any loss of data, productivity, or profits arising out of or
+        related to your use of (or inability to use) Paxon Launcher — including
+        missed calls or notifications while Do Not Disturb, Focus mode, or daily
+        app pause is enabled, or inaccurate weather forecasts from third-party
+        providers.
+      </p>
+      <p>
+        Some jurisdictions do not allow certain warranty exclusions or
+        limitations of liability, so parts of this section may not apply to you.
+      </p>
+    </section>
+
+    <section class="policy-section" id="termination">
+      <h2><span class="section-num">11</span> Termination</h2>
+      <p>
+        You may stop using Paxon Launcher at any time by switching your default
+        home app in Android Settings and uninstalling the App. We may suspend or
+        discontinue distribution of the App, or terminate the license granted in
+        these Terms, if you materially violate them.
+      </p>
+    </section>
+
+    <section class="policy-section" id="changes">
+      <h2><span class="section-num">12</span> Changes to These Terms &amp; Governing Law</h2>
+      <p>
+        We may update these Terms from time to time. Any changes will be posted
+        on this page with an updated <strong>Effective date</strong> at the top.
+        Continuing to use Paxon Launcher after updated Terms are posted means
+        you accept the revised Terms.
+      </p>
+      <p>
+        These Terms are governed by the applicable laws of the developer's
+        jurisdiction, without regard to conflict-of-law principles, and without
+        affecting any mandatory consumer protection rights that apply in your
+        country of residence.
+      </p>
+    </section>
+
+    <section class="policy-section" id="contact">
+      <h2><span class="section-num">13</span> Contact Us</h2>
+      <p>
+        If you have questions about these Terms of Service or Paxon Launcher,
+        please reach out directly:
+      </p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Developer</div>
+          <div class="contact-value">Akshay</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Email</div>
+          <div class="contact-value">
+            <a href="mailto:akshay.paxon@gmail.com">akshay.paxon@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">App Package</div>
+          <div class="contact-value"><code>com.paxon.launcher</code></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Platform</div>
+          <div class="contact-value">Android (Google Play)</div>
+        </div>
+      </div>
+      <div class="callout">
+        <strong>Tip:</strong> When emailing about these Terms, please include
+        <em>"Paxon Launcher Terms"</em> in the subject line so we can respond
+        faster.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Akshay · Paxon Launcher (<code>com.paxon.launcher</code>)</p>
+    <p>
+      <a href="../privacy-policy/">Privacy Policy</a> ·
+      <a href="#top">Terms of Service</a> ·
+      Effective date: December 29, 2026
+    </p>
+  </footer>
+</body>
+</html>
